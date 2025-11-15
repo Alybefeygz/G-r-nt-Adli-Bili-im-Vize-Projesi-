@@ -1,0 +1,22 @@
+{
+  "experiment_date": "2025-11-15T16:23:17.785715",
+  "total_time_seconds": 34.0579731464386,
+  "settings": {
+    "epochs": 15,
+    "batch_size": 32,
+    "image_size": [
+      256,
+      256
+    ]
+  },
+  "results": [
+    {
+      "Deney": "Deney 1",
+      "Dataset": "Video",
+      "Preprocessing": "Hayır",
+      "Accuracy": "0.6111",
+      "Loss": "0.4953",
+      "Training Time (s)": "26.2"
+    }
+  ]
+}
